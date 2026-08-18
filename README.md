@@ -4,6 +4,7 @@
 🔴 Creator of Red Hound  
 🐍 Python, Lua, JS Developer  
 
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=9kTheScripter&label=Profile%20views&color=0e75b6&style=flat" alt="9k" /> </p>
 
 ### 🧠 About Me
 
